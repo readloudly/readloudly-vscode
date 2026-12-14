@@ -12,8 +12,8 @@ context: |
 
   Polyrepo. The workspace root is NOT a git repo; each service is its own repo: backend (NestJS 10,
   the hub and system of record), parser (NestJS 9 + Python, handles untrusted files),
-  notification-service (NestJS 11 + Socket.IO), frontend (Next.js 15 static export), admin
-  (Next.js 13 static export, privileged), landing (Laravel 12), readloudly-native (Expo 54),
+  notification-service (NestJS 11 + Socket.IO), rl-web (TanStack Start: web app + landing, static export), admin
+  (Next.js 13 static export, privileged), readloudly-native (Expo 54),
   rl-chrome-extension (MV3). mcp-server and readloudly-desktop are untracked. Services talk only
   over HTTP, Redis pub/sub, Socket.IO, MCP and direct CDN reads; there is no shared package.
 
